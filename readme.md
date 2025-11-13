@@ -1,18 +1,24 @@
-# OpenLayers + Vite
+Installation
 
-This example demonstrates how the `ol` package can be used with [Vite](https://vitejs.dev/).
+Clone the repo and install dependencies:
 
-To get started, run the following (requires Node 14+):
+`bash
+git clone https://github.com/velmuruganwebdev-crypto/OpenLayers_CSV.git
+cd OpenLayers_CSV
+npm install
+`
 
-    npx create-ol-app my-app --template vite
+---
 
-Then change into your new `my-app` directory and start a development server (available at http://localhost:5173):
+Start the development server:
 
-    cd my-app
-    npm start
+`bash
+npm start
+`
 
-To generate a build ready for production:
+Open in browser: http://localhost:5173
 
-    npm run build
+Build for production:
 
-Then deploy the contents of the `dist` directory to your server.  You can also run `npm run serve` to serve the results of the `dist` directory for preview.
+`bash
+npm run build
